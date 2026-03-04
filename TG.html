@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Style the header */
+header {
+  background-color: #673AB7;
+  width: 100%;
+  padding: 100px;
+  text-align: center;
+  font-size: 35px;
+  color: white;
+}
+
+/* Create two columns/boxes that floats next to each other */
+nav {
+  float: left;
+  width: 100%;
+  height: 300px; /* only for demonstration, should be removed */
+  background: #B388FF;
+  padding: 30px;
+}
+
+/* Style the list inside the menu */
+nav ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+article {
+  float: left;
+  padding: 100px;
+  width: 100%;
+  background-color: #7C4DFF;
+  height: 30px; /* only for demonstration, should be removed */
+}
+
+/* Clear floats after the columns */
+section::after {
+  content: "";
+  display: table;
+  clear: both;
+}
+
+/* Style the footer */
+footer {
+  background-color: #673AB7;
+  padding: 10px;
+  text-align: center;
+  color: white;
+}
+
+/* Responsive layout - makes the two columns/boxes stack on top of each other instead of next to each other, on small screens */
+@media (max-width: 600px) {
+  nav, article {
+    width: 100%;
+    height: auto;
+  }
+}
+</style>
+</head>
+<body>
+<header>
+  <h2>Anime</h2>
+</header>
+
+<section>
+  <nav>
+    <ul>
+      <li><a href="SDS.html">Seven Deadly Sins</a></li>
+      <li><a href="DGM.html">D Gray-man</a></li>
+      <li><a href="FP.html">Fluffy Paradise</a></li>
+      <li><a href="MVD.html">My Next Life as a Villainess all roots lead to doom</a></li>
+      <li><a href="TG.html">Tokyo Ghoul</a></li>
+    </ul>
+  </nav>
+  
+  <article>
+    <h1>Tokyo Ghoul</h1>
+    <p>Tokyo Ghoul is a dark fantasy horror series set in an alternate Tokyo where flesh-eating ghouls hide among humans. The story follows college student Ken Kaneki, who becomes a half-ghoul after a near-fatal encounter with one. He must navigate the dangerous underworld, struggle with his new cravings, and hide his identity from the C.C.G. investigators.</p>
+  </section>
+    <footer>
+  <p>Footer</p>
+</footer>
+
+</body>
+</html>
